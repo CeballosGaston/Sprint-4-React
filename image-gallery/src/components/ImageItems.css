@@ -1,0 +1,14 @@
+/* ImageItem.css */
+.featured {
+  border: 3px solid rgb(194, 37, 37);      /* Borde especial para la destacada */
+  padding: 4px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  border-radius: 1rem;
+  background-color: rgb(113, 113, 214);
+}
+
+.image-item img {
+  width: 100%;                 /* Que las imágenes no se salgan del contenedor */
+  border-radius: 4px;
+  display: block;
+}
