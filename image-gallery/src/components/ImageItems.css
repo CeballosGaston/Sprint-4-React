@@ -8,7 +8,6 @@
 }
 
 .image-item img {
-  width: 100%;                 /* Que las imágenes no se salgan del contenedor */
-  border-radius: 4px;
+  width: 100%;                 
   display: block;
 }
